@@ -2,7 +2,7 @@
 
 A web app with a machine learning model that reads hotel reviews in English and says whether they are positive or negative. It also shows which words influenced the result and compares hotels by their most common complaints.
 
-**Live app:** ADD YOUR LINK HERE
+Live app: https://tsvety-hotel-reviews.streamlit.app/
 
 ## What it does
 - Checks one review and shows how sure the model is
